@@ -1,1 +1,2 @@
 Practical 4 - Creating and pushing a new file using Git
+This file demonstrates modifying an existing file in Git.
